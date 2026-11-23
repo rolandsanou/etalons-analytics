@@ -11,7 +11,7 @@
    "gf_pm": 1.4,
    "ga_pm": 1.15,
    "ppg": 1.65,
-   "opp_elo_avg": 1588.0,
+   "opp_elo_avg": 1587.0,
    "n_elo": 19,
    "comp_afcon": 11,
    "comp_afcon_qual": 5,
@@ -71,7 +71,7 @@
    "gf_pm": 2.07,
    "ga_pm": 1.21,
    "ppg": 1.93,
-   "opp_elo_avg": 1511.0,
+   "opp_elo_avg": 1513.0,
    "n_elo": 13,
    "comp_afcon": 2,
    "comp_afcon_qual": 2,
@@ -582,20 +582,20 @@
     "club": "Rahimo"
    },
    {
-    "name": "Asharaf Tapsoba",
-    "pos": "FW",
-    "age": 16.6,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "Réal du Faso"
-   },
-   {
     "name": "Adesina Ramanou",
     "pos": "MF",
     "age": 16.7,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "New Stars"
+   },
+   {
+    "name": "Asharaf Tapsoba",
+    "pos": "FW",
+    "age": 16.7,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "Réal du Faso"
    },
    {
     "name": "Abdoul Ouédraogo",
@@ -654,20 +654,20 @@
     "club": "Rahimo"
    },
    {
-    "name": "Mohamed Sako",
-    "pos": "MF",
-    "age": 17.8,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "Basga JO"
-   },
-   {
     "name": "Alassana Bagayogo",
     "pos": "FW",
     "age": 17.9,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "AJEB"
+   },
+   {
+    "name": "Mohamed Sako",
+    "pos": "MF",
+    "age": 17.9,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "Basga JO"
    },
    {
     "name": "Ismaila Sawadogo",
@@ -678,20 +678,20 @@
     "club": "Cheetah FC"
    },
    {
-    "name": "Kassoum Nana",
-    "pos": "MF",
-    "age": 18.0,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "Basga JO"
-   },
-   {
     "name": "Abdoulaye Diaby",
     "pos": "FW",
     "age": 18.1,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "AD DUHA"
+   },
+   {
+    "name": "Kassoum Nana",
+    "pos": "MF",
+    "age": 18.1,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "Basga JO"
    },
    {
     "name": "Soungalo Konaté",
@@ -768,7 +768,7 @@
    {
     "name": "Appolinaire Bougma",
     "pos": "FW",
-    "age": 19.8,
+    "age": 19.9,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "AS ECO"
@@ -854,16 +854,16 @@
     "club": "Association Nassara FC"
    },
    {
-    "name": "Junior Traore",
-    "pos": "DF",
-    "age": 20.7,
+    "name": "Baldé Bah",
+    "pos": "MF",
+    "age": 20.8,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "News Stars FC"
    },
    {
-    "name": "Baldé Bah",
-    "pos": "MF",
+    "name": "Junior Traore",
+    "pos": "DF",
     "age": 20.8,
     "window_id": "u17-2023",
     "level": "U17",
@@ -5006,7 +5006,7 @@
    "ppg": 2.22,
    "gf_pm": 1.56,
    "ga_pm": 0.78,
-   "opp_elo_avg": 1486,
+   "opp_elo_avg": 1487,
    "gated": 1
   },
   {
@@ -5030,7 +5030,7 @@
    "ppg": 1.17,
    "gf_pm": 0.83,
    "ga_pm": 1.33,
-   "opp_elo_avg": 1668,
+   "opp_elo_avg": 1664,
    "gated": 1
   },
   {
@@ -5042,7 +5042,7 @@
    "ppg": 1.62,
    "gf_pm": 1.54,
    "ga_pm": 1.15,
-   "opp_elo_avg": 1558,
+   "opp_elo_avg": 1559,
    "gated": 1
   }
  ],

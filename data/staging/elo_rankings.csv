@@ -1,238 +1,238 @@
 rank,team,elo
-1,Spain,2322.2
-2,England,2236.2
-3,Argentina,2235.0
-4,France,2137.4
-5,Colombia,2071.0
-6,Brazil,2067.2
-7,Belgium,2064.0
-8,Portugal,2058.9
-9,Switzerland,2039.6
+1,Spain,2322.7
+2,England,2236.3
+3,Argentina,2235.7
+4,France,2137.5
+5,Colombia,2071.3
+6,Brazil,2067.5
+7,Belgium,2064.2
+8,Portugal,2059.3
+9,Switzerland,2039.4
 10,Netherlands,2028.9
-11,Morocco,2025.6
-12,Germany,2018.4
-13,Norway,1996.6
-14,Japan,1975.5
+11,Morocco,2025.9
+12,Germany,2018.5
+13,Norway,1996.7
+14,Japan,1975.8
 15,Italy,1969.9
-16,Uruguay,1964.2
-17,Ecuador,1950.0
-18,Mexico,1944.7
-19,Paraguay,1942.9
-20,Denmark,1936.5
+16,Uruguay,1965.8
+17,Ecuador,1950.2
+18,Mexico,1945.1
+19,Paraguay,1943.2
+20,Denmark,1936.7
 21,Croatia,1926.0
-22,United States,1901.9
-23,Austria,1901.4
-24,Australia,1881.8
-25,Senegal,1881.3
+22,United States,1902.1
+23,Austria,1902.0
+24,Australia,1882.2
+25,Senegal,1882.0
 26,Russia,1874.1
-27,Iran,1870.4
-28,Canada,1866.5
-29,Turkey,1838.4
-30,South Korea,1836.8
-31,Greece,1836.7
-32,Sweden,1836.0
-33,Ivory Coast,1833.6
-34,Egypt,1821.7
+27,Iran,1871.2
+28,Canada,1866.6
+29,Turkey,1838.5
+30,South Korea,1836.6
+31,Greece,1836.6
+32,Sweden,1836.2
+33,Ivory Coast,1834.4
+34,Egypt,1822.4
 35,Chile,1814.2
-36,Nigeria,1813.0
-37,Basque Country,1807.2
+36,Nigeria,1814.1
+37,Basque Country,1807.7
 38,Jersey,1805.8
-39,Venezuela,1805.3
-40,Hungary,1798.7
-41,Ukraine,1797.8
-42,Slovenia,1795.0
-43,Algeria,1794.0
-44,Scotland,1789.3
-45,Republic of Ireland,1780.0
-46,DR Congo,1778.8
-47,Panama,1774.2
-48,Mali,1768.2
-49,Peru,1764.8
+39,Venezuela,1805.6
+40,Hungary,1798.8
+41,Ukraine,1797.6
+42,Algeria,1794.7
+43,Slovenia,1793.9
+44,Scotland,1789.2
+45,DR Congo,1781.9
+46,Republic of Ireland,1779.3
+47,Panama,1774.5
+48,Peru,1764.9
+49,Mali,1764.2
 50,Northern Cyprus,1754.9
-51,Uzbekistan,1748.9
-52,Cameroon,1747.3
-53,Poland,1741.2
-54,Saudi Arabia,1740.1
-55,Northern Ireland,1737.9
-56,Jordan,1736.5
-57,Kosovo,1733.6
-58,Serbia,1730.6
-59,Wales,1727.1
-60,Bosnia and Herzegovina,1726.0
-61,Czech Republic,1724.2
-62,South Africa,1720.8
-63,Slovakia,1720.0
-64,Costa Rica,1716.8
+51,Uzbekistan,1749.8
+52,Cameroon,1747.6
+53,Saudi Arabia,1743.0
+54,Poland,1742.2
+55,Jordan,1741.8
+56,Northern Ireland,1738.3
+57,Serbia,1730.6
+58,Wales,1727.5
+59,Bosnia and Herzegovina,1727.4
+60,Kosovo,1726.5
+61,Czech Republic,1721.7
+62,Slovakia,1720.2
+63,Costa Rica,1717.2
+64,South Africa,1714.8
 65,Isle of Man,1709.2
-66,New Zealand,1702.5
-67,Albania,1702.1
-68,United Arab Emirates,1696.5
-69,Bolivia,1694.2
-70,Iceland,1688.4
-71,Jamaica,1687.6
-72,Israel,1686.8
+66,New Zealand,1703.3
+67,Albania,1701.6
+68,United Arab Emirates,1696.9
+69,Jamaica,1695.8
+70,Bolivia,1694.3
+71,Iceland,1687.9
+72,Israel,1686.1
 73,Haiti,1678.9
-74,Burkina Faso,1673.5
-75,Honduras,1671.2
-76,Padania,1660.5
-77,Iraq,1656.2
-78,Georgia,1653.3
-79,Romania,1640.8
-80,Ynys Môn,1639.9
-81,Guatemala,1638.6
-82,Curaçao,1628.0
-83,Angola,1625.4
-84,Ghana,1624.7
-85,Cape Verde,1608.3
-86,Palestine,1607.8
+74,Burkina Faso,1673.7
+75,Honduras,1672.2
+76,Padania,1660.6
+77,Iraq,1657.1
+78,Georgia,1653.6
+79,Romania,1649.7
+80,Guatemala,1640.6
+81,Ynys Môn,1639.9
+82,Cape Verde,1630.0
+83,Curaçao,1628.2
+84,Ghana,1625.0
+85,Angola,1625.0
+86,Palestine,1620.2
 87,Suriname,1601.6
-88,Finland,1595.3
-89,Gambia,1592.1
-90,Guinea,1589.2
-91,Tunisia,1589.1
+88,Finland,1595.2
+89,Gambia,1592.6
+90,Guinea,1590.6
+91,Tunisia,1589.2
 92,Tamil Eelam,1586.5
-93,Benin,1581.4
-94,Belarus,1581.2
-95,North Macedonia,1580.9
-96,Syria,1571.8
-97,Qatar,1570.9
-98,Montenegro,1569.0
-99,Uganda,1555.6
-100,Oman,1552.3
-101,Zambia,1551.5
-102,Thailand,1547.7
-103,Libya,1547.7
-104,Togo,1542.9
-105,Zanzibar,1534.7
-106,Gabon,1522.9
-107,Mozambique,1520.6
-108,Guyana,1520.5
-109,Vietnam,1510.6
-110,New Caledonia,1510.2
-111,Zimbabwe,1507.8
-112,China,1503.2
-113,Shetland,1503.2
-114,Trinidad and Tobago,1497.0
-115,Greenland,1494.2
-116,Guinea-Bissau,1494.2
-117,North Korea,1494.1
-118,Comoros,1493.6
-119,French Guiana,1492.9
-120,Dominican Republic,1492.0
-121,Kyrgyzstan,1491.5
-122,Niger,1488.1
-123,Estonia,1487.3
-124,Malaysia,1487.3
-125,Bulgaria,1487.0
-126,Tahiti,1485.9
-127,El Salvador,1479.6
-128,Rwanda,1475.9
-129,Bahrain,1475.5
-130,Indonesia,1474.9
-131,Madagascar,1470.6
-132,Martinique,1470.2
-133,Gozo,1467.8
-134,Kazakhstan,1466.6
-135,Rouet-Provence,1465.4
-136,Faroe Islands,1464.8
-137,Sudan,1458.8
-138,Kuwait,1457.2
-139,Guadeloupe,1456.5
-140,East Turkestan,1455.1
-141,Kenya,1454.9
-142,Lebanon,1452.0
-143,Burundi,1448.7
-144,Vanuatu,1445.9
-145,Malawi,1443.8
-146,Sierra Leone,1441.9
-147,Liberia,1441.7
-148,Tajikistan,1440.8
-149,Equatorial Guinea,1439.1
-150,Cuba,1438.6
-151,Western Isles,1436.1
-152,Nicaragua,1431.2
-153,Fiji,1428.9
-154,Botswana,1428.3
-155,Mauritania,1424.8
-156,Papua New Guinea,1421.5
-157,Azerbaijan,1420.2
-158,Armenia,1419.9
-159,Marshall Islands,1417.5
-160,Namibia,1408.9
-161,Lesotho,1407.1
-162,Canton Ticino,1406.3
-163,Luxembourg,1404.8
-164,Ethiopia,1401.8
-165,Saint Vincent and the Grenadines,1400.3
-166,Tanzania,1399.1
-167,Orkney,1397.3
-168,Solomon Islands,1391.2
-169,Turkmenistan,1387.4
+93,Benin,1585.7
+94,Belarus,1581.5
+95,North Macedonia,1580.7
+96,Syria,1572.8
+97,Montenegro,1569.2
+98,Qatar,1567.7
+99,Uganda,1556.4
+100,Oman,1552.6
+101,Zambia,1552.4
+102,Thailand,1549.1
+103,Libya,1548.2
+104,Togo,1543.2
+105,Zanzibar,1535.0
+106,Vietnam,1533.9
+107,Gabon,1523.5
+108,Mozambique,1521.1
+109,Guyana,1519.2
+110,New Caledonia,1508.4
+111,Zimbabwe,1508.3
+112,Shetland,1503.2
+113,China,1501.5
+114,Trinidad and Tobago,1496.9
+115,Guinea-Bissau,1495.4
+116,North Korea,1494.6
+117,Greenland,1494.3
+118,Kyrgyzstan,1493.8
+119,Comoros,1493.6
+120,Dominican Republic,1491.6
+121,Niger,1488.5
+122,Bulgaria,1487.4
+123,Estonia,1487.1
+124,French Guiana,1486.6
+125,Tahiti,1485.7
+126,El Salvador,1480.4
+127,Indonesia,1476.6
+128,Bahrain,1475.5
+129,Madagascar,1471.4
+130,Martinique,1470.4
+131,Rwanda,1469.7
+132,Gozo,1467.8
+133,Kazakhstan,1466.8
+134,Rouet-Provence,1465.4
+135,Faroe Islands,1464.9
+136,Lebanon,1460.5
+137,Sudan,1459.0
+138,Kuwait,1457.8
+139,East Turkestan,1455.1
+140,Kenya,1454.7
+141,Guadeloupe,1453.8
+142,Burundi,1449.2
+143,Vanuatu,1446.2
+144,Liberia,1444.8
+145,Malawi,1444.6
+146,Sierra Leone,1444.0
+147,Tajikistan,1441.2
+148,Equatorial Guinea,1440.0
+149,Cuba,1438.4
+150,Western Isles,1436.1
+151,Nicaragua,1430.7
+152,Fiji,1429.1
+153,Botswana,1428.5
+154,Papua New Guinea,1421.5
+155,Azerbaijan,1420.5
+156,Mauritania,1420.2
+157,Armenia,1419.7
+158,Marshall Islands,1417.5
+159,Namibia,1409.9
+160,Lesotho,1407.1
+161,Canton Ticino,1406.3
+162,Luxembourg,1406.1
+163,Ethiopia,1404.1
+164,Tanzania,1400.6
+165,Saint Vincent and the Grenadines,1399.2
+166,Orkney,1397.3
+167,Malaysia,1394.5
+168,Solomon Islands,1392.2
+169,Turkmenistan,1388.1
 170,Raetia,1384.9
-171,Cyprus,1379.2
-172,Puerto Rico,1362.9
-173,Lithuania,1358.3
-174,Malta,1350.0
+171,Cyprus,1380.0
+172,Puerto Rico,1362.8
+173,Lithuania,1358.4
+174,Malta,1350.2
 175,Hitra,1343.4
-176,Moldova,1341.6
-177,Congo,1323.4
-178,Hong Kong,1322.1
-179,Yemen,1319.5
-180,Saint Lucia,1317.6
-181,Central African Republic,1315.6
-182,Latvia,1307.0
-183,Singapore,1306.0
-184,Philippines,1299.1
-185,Saint Kitts and Nevis,1290.5
-186,Saint Martin,1290.0
-187,Montserrat,1287.3
+176,Moldova,1341.7
+177,Hong Kong,1324.4
+178,Congo,1324.1
+179,Yemen,1316.9
+180,Central African Republic,1315.5
+181,Saint Lucia,1314.4
+182,Singapore,1312.4
+183,Latvia,1307.0
+184,Philippines,1294.0
+185,Saint Martin,1290.0
+186,Saint Kitts and Nevis,1290.0
+187,Montserrat,1286.8
 188,Tibet,1267.8
-189,India,1264.5
-190,Eritrea,1259.6
-191,Eswatini,1248.3
-192,Sint Maarten,1240.0
-193,Bermuda,1237.9
-194,South Sudan,1226.6
-195,Aruba,1225.8
-196,Grenada,1225.4
-197,Belize,1224.9
-198,Samoa,1214.6
-199,Chad,1201.9
+189,India,1267.5
+190,Eritrea,1259.4
+191,Eswatini,1247.2
+192,Sint Maarten,1238.7
+193,South Sudan,1227.6
+194,Grenada,1226.0
+195,Aruba,1225.6
+196,Belize,1222.7
+197,Samoa,1214.7
+198,Bermuda,1211.7
+199,Chad,1204.3
 200,Frøya,1194.6
-201,Barbados,1192.6
-202,Mauritius,1174.3
-203,Afghanistan,1173.2
-204,Myanmar,1161.3
-205,São Tomé and Príncipe,1160.3
-206,Dominica,1148.9
-207,Cook Islands,1147.8
-208,Pakistan,1145.6
-209,Antigua and Barbuda,1144.5
-210,Gibraltar,1143.1
-211,Andorra,1141.9
-212,Bonaire,1129.1
-213,Bangladesh,1111.7
-214,Nepal,1101.7
+201,Barbados,1188.9
+202,São Tomé and Príncipe,1175.7
+203,Afghanistan,1175.0
+204,Mauritius,1165.1
+205,Nepal,1158.8
+206,Myanmar,1157.7
+207,Dominica,1148.7
+208,Cook Islands,1147.9
+209,Pakistan,1146.8
+210,Antigua and Barbuda,1144.0
+211,Gibraltar,1143.4
+212,Andorra,1141.9
+213,Bonaire,1128.8
+214,Bangladesh,1111.4
 215,Djibouti,1097.2
-216,Cambodia,1076.2
-217,Somalia,1074.7
-218,Taiwan,1054.6
-219,Sri Lanka,1031.5
-220,Cayman Islands,1023.7
-221,United States Virgin Islands,1017.4
-222,Turks and Caicos Islands,1014.9
-223,Liechtenstein,984.9
-224,Mongolia,984.0
-225,Seychelles,979.2
-226,Guam,974.6
-227,British Virgin Islands,973.0
-228,Maldives,966.4
-229,Laos,930.5
-230,Bahamas,929.6
-231,American Samoa,923.6
-232,San Marino,892.3
-233,Timor-Leste,891.1
-234,Anguilla,875.8
-235,Brunei,865.4
-236,Bhutan,860.4
-237,Macau,839.3
+216,Cambodia,1076.5
+217,Somalia,1074.0
+218,Taiwan,1052.1
+219,Sri Lanka,1032.1
+220,Cayman Islands,1023.5
+221,United States Virgin Islands,1017.0
+222,Turks and Caicos Islands,1014.2
+223,Liechtenstein,984.8
+224,Seychelles,979.1
+225,Mongolia,977.5
+226,Guam,976.4
+227,British Virgin Islands,972.8
+228,Maldives,966.8
+229,Bahamas,929.4
+230,Laos,925.8
+231,American Samoa,923.9
+232,San Marino,892.9
+233,Anguilla,875.4
+234,Bhutan,862.0
+235,Brunei,861.6
+236,Timor-Leste,858.8
+237,Macau,844.4
