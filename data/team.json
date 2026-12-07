@@ -552,7 +552,7 @@
    {
     "name": "Adriana Dambre",
     "pos": "DF",
-    "age": 16.0,
+    "age": 16.1,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Al-Sadd"
@@ -624,7 +624,7 @@
    {
     "name": "Halidou Diakité",
     "pos": "MF",
-    "age": 17.4,
+    "age": 17.5,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Champi"
@@ -640,7 +640,7 @@
    {
     "name": "Issouf Bara",
     "pos": "FW",
-    "age": 17.6,
+    "age": 17.7,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Rahimo"
@@ -648,18 +648,10 @@
    {
     "name": "Oumar Sanogo",
     "pos": "DF",
-    "age": 17.6,
+    "age": 17.7,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Rahimo"
-   },
-   {
-    "name": "Alassana Bagayogo",
-    "pos": "FW",
-    "age": 17.9,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "AJEB"
    },
    {
     "name": "Mohamed Sako",
@@ -676,6 +668,14 @@
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Cheetah FC"
+   },
+   {
+    "name": "Alassana Bagayogo",
+    "pos": "FW",
+    "age": 18.0,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "AJEB"
    },
    {
     "name": "Abdoulaye Diaby",
@@ -712,7 +712,7 @@
    {
     "name": "Mohamed Fofana",
     "pos": "MF",
-    "age": 18.5,
+    "age": 18.6,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "New Stars"
@@ -752,7 +752,7 @@
    {
     "name": "Hamzah Traoré",
     "pos": "DF",
-    "age": 19.6,
+    "age": 19.7,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Rahimo"
@@ -854,17 +854,17 @@
     "club": "Association Nassara FC"
    },
    {
-    "name": "Baldé Bah",
-    "pos": "MF",
+    "name": "Junior Traore",
+    "pos": "DF",
     "age": 20.8,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "News Stars FC"
    },
    {
-    "name": "Junior Traore",
-    "pos": "DF",
-    "age": 20.8,
+    "name": "Baldé Bah",
+    "pos": "MF",
+    "age": 20.9,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "News Stars FC"
