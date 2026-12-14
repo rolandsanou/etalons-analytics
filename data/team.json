@@ -560,7 +560,7 @@
    {
     "name": "Comi Ouattara",
     "pos": "DF",
-    "age": 16.1,
+    "age": 16.2,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Rahimo"
@@ -576,18 +576,10 @@
    {
     "name": "Alassane Traoré",
     "pos": "GK",
-    "age": 16.4,
+    "age": 16.5,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Rahimo"
-   },
-   {
-    "name": "Adesina Ramanou",
-    "pos": "MF",
-    "age": 16.7,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "New Stars"
    },
    {
     "name": "Asharaf Tapsoba",
@@ -598,9 +590,17 @@
     "club": "Réal du Faso"
    },
    {
+    "name": "Adesina Ramanou",
+    "pos": "MF",
+    "age": 16.8,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "New Stars"
+   },
+   {
     "name": "Abdoul Ouédraogo",
     "pos": "DF",
-    "age": 16.9,
+    "age": 17.0,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "USO"
@@ -608,7 +608,7 @@
    {
     "name": "Assifou Koné",
     "pos": "MF",
-    "age": 16.9,
+    "age": 17.0,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Sporting"
@@ -616,7 +616,7 @@
    {
     "name": "Prince Ouédraogo",
     "pos": "GK",
-    "age": 16.9,
+    "age": 17.0,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Réal du Faso"
@@ -728,7 +728,7 @@
    {
     "name": "Farouz Ouedraogo",
     "pos": "FW",
-    "age": 18.9,
+    "age": 19.0,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Rahimo"
@@ -736,7 +736,7 @@
    {
     "name": "Emmanuel Ouédraogo",
     "pos": "MF",
-    "age": 19.0,
+    "age": 19.1,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Rahimo"
@@ -774,9 +774,17 @@
     "club": "AS ECO"
    },
    {
+    "name": "Lassina Traoré",
+    "pos": "DF",
+    "age": 19.9,
+    "window_id": "u17-2023",
+    "level": "U17",
+    "club": "Rahimo"
+   },
+   {
     "name": "Arouna Ouattara",
     "pos": "MF",
-    "age": 19.9,
+    "age": 20.0,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Vitesse"
@@ -784,18 +792,10 @@
    {
     "name": "Landry Yaméogo",
     "pos": "DF",
-    "age": 19.9,
+    "age": 20.0,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Réal du Faso"
-   },
-   {
-    "name": "Lassina Traoré",
-    "pos": "DF",
-    "age": 19.9,
-    "window_id": "u17-2023",
-    "level": "U17",
-    "club": "Rahimo"
    },
    {
     "name": "Aly Sory",
@@ -822,20 +822,20 @@
     "club": "Red Star FC"
    },
    {
-    "name": "Drissa Traoré",
-    "pos": "DF",
-    "age": 20.3,
-    "window_id": "u17-2023",
-    "level": "U17",
-    "club": "Tenakourou"
-   },
-   {
     "name": "Mohamed Traoré",
     "pos": "GK",
     "age": 20.3,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Shamuel"
+   },
+   {
+    "name": "Drissa Traoré",
+    "pos": "DF",
+    "age": 20.4,
+    "window_id": "u17-2023",
+    "level": "U17",
+    "club": "Tenakourou"
    },
    {
     "name": "Nouhoun Bamba",
@@ -880,7 +880,7 @@
    {
     "name": "Cheick Camara",
     "pos": "MF",
-    "age": 20.9,
+    "age": 21.0,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Vitesse"
