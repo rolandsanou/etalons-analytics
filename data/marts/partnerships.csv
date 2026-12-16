@@ -97,7 +97,7 @@ lassina-traore,Lassina Traoré,FW,saidou-simpore,Saïdou Simporé,DF,DF-FW,12,63
 lassina-traore,Lassina Traoré,FW,steeve-yago,Steeve Yago,DF,DF-FW,11,629,11,11,0,0.0,1
 issoufou-dayo,Issoufou Dayo,DF,stephane-aziz-ki,Stephane Aziz Ki,MF,DF-MF,13,626,10,5,5,0.72,1
 adamo-nagalo,Adamo Nagalo,DF,edmond-tapsoba,Edmond Tapsoba,DF,DF-DF,9,613,9,12,-3,-0.44,1
-edmond-tapsoba,Edmond Tapsoba,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,7,612,9,11,-2,-0.29,1
+edmond-tapsoba,Edmond Tapsoba,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,7,612,9,11,-2,-0.29,1
 adama-guira,Adama Guira,MF,bertrand-traore,Bertrand Traoré,FW,MF-FW,8,611,6,7,-1,-0.15,1
 issoufou-dayo,Issoufou Dayo,DF,lassina-traore,Lassina Traoré,FW,DF-FW,10,608,12,8,4,0.59,1
 edmond-tapsoba,Edmond Tapsoba,DF,ousseni-bouda,Ousseni Bouda,FW,DF-FW,12,603,9,8,1,0.15,1
@@ -105,7 +105,7 @@ gustavo-sangare,Gustavo Sangaré,MF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF
 abdoul-tapsoba,Abdoul Tapsoba,FW,blati-toure,Blati Touré,MF,MF-FW,12,595,11,9,2,0.3,1
 arsene-kouassi,Arsène Kouassi,DF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,DF-MF,7,587,5,5,0,0.0,1
 blati-toure,Blati Touré,MF,cyrille-bayala,Cyrille Bayala,FW,MF-FW,8,575,5,5,0,0.0,1
-dango-ouattara,Dango Ouattara,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,7,571,9,11,-2,-0.32,1
+dango-ouattara,Dango Ouattara,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,7,571,9,11,-2,-0.32,1
 cyrille-bayala,Cyrille Bayala,FW,issa-kabore,Issa Kaboré,DF,DF-FW,8,565,5,3,2,0.32,1
 arsene-kouassi,Arsène Kouassi,DF,dango-ouattara,Dango Ouattara,FW,DF-FW,7,562,5,9,-4,-0.64,1
 adamo-nagalo,Adamo Nagalo,DF,steeve-yago,Steeve Yago,DF,DF-DF,8,556,14,7,7,1.13,1
@@ -177,7 +177,7 @@ adamo-nagalo,Adamo Nagalo,DF,bertrand-traore,Bertrand Traoré,FW,DF-FW,8,391,11,
 georgi-minoungou,Georgi Minoungou,FW,herve-koffi,Hervé Koffi,GK,GK-FW,9,390,9,4,5,1.15,1
 adamo-nagalo,Adamo Nagalo,DF,cedric-badolo,Cedric Badolo,MF,DF-MF,8,387,7,5,2,0.47,1
 nasser-djiga,Nasser Djiga,DF,steeve-yago,Steeve Yago,DF,DF-DF,5,381,4,8,-4,-0.94,1
-blati-toure,Blati Touré,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,6,379,6,6,0,0.0,1
+blati-toure,Blati Touré,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,6,379,6,6,0,0.0,1
 herve-koffi,Hervé Koffi,GK,josue-tiendrebeogo,Josué Tiendrébéogo,MF,GK-MF,6,378,14,3,11,2.62,1
 mohamed-konate,Mohamed Konaté,FW,saidou-simpore,Saïdou Simporé,DF,DF-FW,13,377,6,5,1,0.24,1
 arsene-kouassi,Arsène Kouassi,DF,issoufou-dayo,Issoufou Dayo,DF,DF-DF,5,376,4,5,-1,-0.24,1
@@ -220,14 +220,14 @@ ousseni-bouda,Ousseni Bouda,FW,sacha-banse,Sacha Bansé,MF,MF-FW,7,323,3,4,-1,-0
 hassane-bande,Hassane Bandé,FW,mohamed-konate,Mohamed Konaté,FW,FW-FW,11,320,1,3,-2,-0.56,1
 bertrand-traore,Bertrand Traoré,FW,saidou-simpore,Saïdou Simporé,DF,DF-FW,9,320,6,2,4,1.12,1
 arsene-kouassi,Arsène Kouassi,DF,issa-kabore,Issa Kaboré,DF,DF-DF,4,316,2,4,-2,-0.57,1
-cedric-badolo,Cedric Badolo,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,5,313,8,6,2,0.58,1
+cedric-badolo,Cedric Badolo,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,5,313,8,6,2,0.58,1
 gustavo-sangare,Gustavo Sangaré,MF,soumaila-ouattara,Soumaïla Ouattara,DF,DF-MF,3,309,5,3,2,,0
 bertrand-traore,Bertrand Traoré,FW,lassina-traore,Lassina Traoré,FW,FW-FW,7,304,10,1,9,2.66,1
 cedric-badolo,Cedric Badolo,MF,gustavo-sangare,Gustavo Sangaré,MF,MF-MF,7,302,6,5,1,0.3,1
 arsene-kouassi,Arsène Kouassi,DF,lohann-doucet,Lohann Doucet,MF,DF-MF,4,302,3,3,0,0.0,1
 issoufou-dayo,Issoufou Dayo,DF,sacha-banse,Sacha Bansé,MF,DF-MF,5,301,4,6,-2,-0.6,1
 farid-ouedraogo,Farid Ouédraogo,GK,lassina-traore,Lassina Traoré,FW,GK-FW,4,301,5,5,0,0.0,1
-issoufou-dayo,Issoufou Dayo,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,4,297,5,4,1,0.3,1
+issoufou-dayo,Issoufou Dayo,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,4,297,5,4,1,0.3,1
 issa-kabore,Issa Kaboré,DF,mohamed-zougrana,Mohamed Zougrana,MF,DF-MF,4,297,6,2,4,1.21,1
 arthur-zagre,Arthur Zagré,DF,edmond-tapsoba,Edmond Tapsoba,DF,DF-DF,4,296,2,4,-2,-0.61,1
 issa-kabore,Issa Kaboré,DF,stephane-aziz-ki,Stephane Aziz Ki,MF,DF-MF,6,294,4,2,2,0.61,1
@@ -242,7 +242,7 @@ mohamed-ouedraogo,Mohamed Ouédraogo,DF,steeve-yago,Steeve Yago,DF,DF-DF,4,284,6
 cyriaque-irie,Cyriaque Irié,FW,issoufou-dayo,Issoufou Dayo,DF,DF-FW,6,284,7,2,5,1.58,1
 cyrille-bayala,Cyrille Bayala,FW,dango-ouattara,Dango Ouattara,FW,FW-FW,4,280,2,2,0,0.0,1
 nasser-djiga,Nasser Djiga,DF,saidou-simpore,Saïdou Simporé,DF,DF-DF,5,280,7,3,4,1.29,1
-kilian-nikiema,Kilian Nikiéma,GK,steeve-yago,Steeve Yago,DF,GK-DF,4,279,5,6,-1,-0.32,1
+kilian-nikiema,Kilian Nikiema,GK,steeve-yago,Steeve Yago,DF,GK-DF,4,279,5,6,-1,-0.32,1
 dango-ouattara,Dango Ouattara,FW,ousseni-bouda,Ousseni Bouda,FW,FW-FW,6,272,5,6,-1,-0.33,1
 abdoul-guiebre,Abdoul Guiebre,DF,bertrand-traore,Bertrand Traoré,FW,DF-FW,4,272,2,2,0,0.0,1
 abdoul-tapsoba,Abdoul Tapsoba,FW,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-FW,6,271,5,4,1,0.33,1
@@ -266,7 +266,7 @@ djibril-ouattara,Djibril Ouattara,FW,edmond-tapsoba,Edmond Tapsoba,DF,DF-FW,5,24
 djibril-ouattara,Djibril Ouattara,FW,issa-kabore,Issa Kaboré,DF,DF-FW,5,248,6,5,1,,0
 sacha-banse,Sacha Bansé,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,5,248,4,2,2,,0
 arsene-kouassi,Arsène Kouassi,DF,cyriaque-irie,Cyriaque Irié,FW,DF-FW,5,247,3,3,0,,0
-kilian-nikiema,Kilian Nikiéma,GK,mohamed-ouedraogo,Mohamed Ouédraogo,DF,GK-DF,4,246,3,6,-3,,0
+kilian-nikiema,Kilian Nikiema,GK,mohamed-ouedraogo,Mohamed Ouédraogo,DF,GK-DF,4,246,3,6,-3,,0
 mohamed-zougrana,Mohamed Zougrana,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,4,244,6,2,4,,0
 arthur-zagre,Arthur Zagré,DF,ousseni-bouda,Ousseni Bouda,FW,DF-FW,4,241,2,2,0,,0
 hassane-bande,Hassane Bandé,FW,josue-tiendrebeogo,Josué Tiendrébéogo,MF,MF-FW,4,238,1,6,-5,,0
@@ -284,7 +284,7 @@ blati-toure,Blati Touré,MF,cyriaque-irie,Cyriaque Irié,FW,MF-FW,5,226,7,0,7,,0
 farid-ouedraogo,Farid Ouédraogo,GK,gustavo-sangare,Gustavo Sangaré,MF,GK-MF,3,225,5,7,-2,,0
 adamo-nagalo,Adamo Nagalo,DF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,DF-MF,5,225,6,5,1,,0
 cedric-badolo,Cedric Badolo,MF,farid-ouedraogo,Farid Ouédraogo,GK,GK-MF,4,225,1,2,-1,,0
-adamo-nagalo,Adamo Nagalo,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,3,223,3,5,-2,,0
+adamo-nagalo,Adamo Nagalo,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,3,223,3,5,-2,,0
 arsene-kouassi,Arsène Kouassi,DF,pierre-landry-kabore,Pierre Landry Kaboré,FW,DF-FW,7,223,1,3,-2,,0
 adama-guira,Adama Guira,MF,soumaila-ouattara,Soumaïla Ouattara,DF,DF-MF,2,222,2,1,1,,0
 herve-koffi,Hervé Koffi,GK,soumaila-ouattara,Soumaïla Ouattara,DF,GK-DF,2,222,2,1,1,,0
@@ -307,15 +307,15 @@ mohamed-konate,Mohamed Konaté,FW,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-FW,5,2
 mohamed-ouedraogo,Mohamed Ouédraogo,DF,saidou-simpore,Saïdou Simporé,DF,DF-DF,5,200,4,2,2,,0
 arthur-zagre,Arthur Zagré,DF,herve-koffi,Hervé Koffi,GK,GK-DF,3,200,2,1,1,,0
 arthur-zagre,Arthur Zagré,DF,nasser-djiga,Nasser Djiga,DF,DF-DF,3,200,2,1,1,,0
-gustavo-sangare,Gustavo Sangaré,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,4,199,2,6,-4,,0
+gustavo-sangare,Gustavo Sangaré,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,4,199,2,6,-4,,0
 issa-kabore,Issa Kaboré,DF,lohann-doucet,Lohann Doucet,MF,DF-MF,2,199,2,1,1,,0
 issoufou-dayo,Issoufou Dayo,DF,ousseni-bouda,Ousseni Bouda,FW,DF-FW,6,197,4,4,0,,0
 blati-toure,Blati Touré,MF,djibril-ouattara,Djibril Ouattara,FW,MF-FW,4,196,6,4,2,,0
-kilian-nikiema,Kilian Nikiéma,GK,mohamed-konate,Mohamed Konaté,FW,GK-FW,4,194,1,3,-2,,0
+kilian-nikiema,Kilian Nikiema,GK,mohamed-konate,Mohamed Konaté,FW,GK-FW,4,194,1,3,-2,,0
 herve-koffi,Hervé Koffi,GK,mohamed-ouedraogo,Mohamed Ouédraogo,DF,GK-DF,2,194,6,2,4,,0
 arthur-zagre,Arthur Zagré,DF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,DF-MF,3,194,2,1,1,,0
 cedric-badolo,Cedric Badolo,MF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-MF,5,192,5,3,2,,0
-hassane-bande,Hassane Bandé,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,3,192,3,1,2,,0
+hassane-bande,Hassane Bandé,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,3,192,3,1,2,,0
 abdoul-guiebre,Abdoul Guiebre,DF,adama-guira,Adama Guira,MF,DF-MF,2,192,1,0,1,,0
 abdoul-guiebre,Abdoul Guiebre,DF,adamo-nagalo,Adamo Nagalo,DF,DF-DF,2,192,1,1,0,,0
 abdoul-guiebre,Abdoul Guiebre,DF,mohamed-konate,Mohamed Konaté,FW,DF-FW,2,192,1,1,0,,0
@@ -328,12 +328,12 @@ abdoul-bandaogo,Abdoul Bandaogo,MF,dango-ouattara,Dango Ouattara,FW,MF-FW,2,188,
 abdoul-bandaogo,Abdoul Bandaogo,MF,edmond-tapsoba,Edmond Tapsoba,DF,DF-MF,2,188,5,1,4,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,issoufou-dayo,Issoufou Dayo,DF,DF-MF,2,188,5,1,4,,0
 bertrand-traore,Bertrand Traoré,FW,pierre-landry-kabore,Pierre Landry Kaboré,FW,FW-FW,4,188,3,3,0,,0
-kilian-nikiema,Kilian Nikiéma,GK,stephane-aziz-ki,Stephane Aziz Ki,MF,GK-MF,4,187,4,3,1,,0
+kilian-nikiema,Kilian Nikiema,GK,stephane-aziz-ki,Stephane Aziz Ki,MF,GK-MF,4,187,4,3,1,,0
 abdoul-guiebre,Abdoul Guiebre,DF,cyrille-bayala,Cyrille Bayala,FW,DF-FW,3,185,1,0,1,,0
 bertrand-traore,Bertrand Traoré,FW,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-FW,3,185,7,2,5,,0
-kilian-nikiema,Kilian Nikiéma,GK,sacha-banse,Sacha Bansé,MF,GK-MF,2,184,3,4,-1,,0
+kilian-nikiema,Kilian Nikiema,GK,sacha-banse,Sacha Bansé,MF,GK-MF,2,184,3,4,-1,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,blati-toure,Blati Touré,MF,MF-MF,2,183,5,1,4,,0
-kilian-nikiema,Kilian Nikiéma,GK,lassina-traore,Lassina Traoré,FW,GK-FW,3,183,3,3,0,,0
+kilian-nikiema,Kilian Nikiema,GK,lassina-traore,Lassina Traoré,FW,GK-FW,3,183,3,3,0,,0
 abdoul-guiebre,Abdoul Guiebre,DF,hassane-bande,Hassane Bandé,FW,DF-FW,4,181,2,0,2,,0
 adama-guira,Adama Guira,MF,mamady-bangre,Mamady Bangré,FW,MF-FW,4,180,1,2,-1,,0
 issoufou-dayo,Issoufou Dayo,DF,mamady-bangre,Mamady Bangré,FW,DF-FW,4,180,1,2,-1,,0
@@ -347,7 +347,7 @@ abdoul-bandaogo,Abdoul Bandaogo,MF,issa-kabore,Issa Kaboré,DF,DF-MF,2,176,4,1,3
 blati-toure,Blati Touré,MF,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-MF,5,175,5,4,1,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,cyrille-bayala,Cyrille Bayala,FW,FW-FW,3,174,2,2,0,,0
 bertrand-traore,Bertrand Traoré,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,2,174,4,3,1,,0
-issa-kabore,Issa Kaboré,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,2,174,3,1,2,,0
+issa-kabore,Issa Kaboré,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,2,174,3,1,2,,0
 djibril-ouattara,Djibril Ouattara,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,2,173,4,3,1,,0
 arthur-zagre,Arthur Zagré,DF,lohann-doucet,Lohann Doucet,MF,DF-MF,2,172,1,2,-1,,0
 ousseni-bouda,Ousseni Bouda,FW,steeve-yago,Steeve Yago,DF,DF-FW,6,171,2,4,-2,,0
@@ -376,10 +376,10 @@ issa-kabore,Issa Kaboré,DF,zakaria-sanogo,Zakaria Sanogo,FW,DF-FW,5,148,1,4,-3,
 steeve-yago,Steeve Yago,DF,zakaria-sanogo,Zakaria Sanogo,FW,DF-FW,5,148,1,4,-3,,0
 dramane-salou,Dramane Salou,MF,issa-kabore,Issa Kaboré,DF,DF-MF,5,148,1,2,-1,,0
 blati-toure,Blati Touré,MF,sacha-banse,Sacha Bansé,MF,MF-MF,4,148,4,3,1,,0
-kilian-nikiema,Kilian Nikiéma,GK,saidou-simpore,Saïdou Simporé,DF,GK-DF,5,148,2,2,0,,0
+kilian-nikiema,Kilian Nikiema,GK,saidou-simpore,Saïdou Simporé,DF,GK-DF,5,148,2,2,0,,0
 herve-koffi,Hervé Koffi,GK,mamady-bangre,Mamady Bangré,FW,GK-FW,3,147,1,0,1,,0
 issa-kabore,Issa Kaboré,DF,mamady-bangre,Mamady Bangré,FW,DF-FW,3,147,1,0,1,,0
-bertrand-traore,Bertrand Traoré,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,2,147,2,1,1,,0
+bertrand-traore,Bertrand Traoré,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,2,147,2,1,1,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,cedric-badolo,Cedric Badolo,MF,MF-FW,2,147,4,0,4,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,hassane-bande,Hassane Bandé,FW,FW-FW,2,147,4,0,4,,0
 cyriaque-irie,Cyriaque Irié,FW,steeve-yago,Steeve Yago,DF,DF-FW,2,147,0,2,-2,,0
@@ -405,7 +405,7 @@ nasser-djiga,Nasser Djiga,DF,ousmane-camara,Ousmane Camara,FW,DF-FW,3,140,2,2,0,
 abdoul-tapsoba,Abdoul Tapsoba,FW,dango-ouattara,Dango Ouattara,FW,FW-FW,4,139,2,2,0,,0
 edmond-tapsoba,Edmond Tapsoba,DF,ousmane-camara,Ousmane Camara,FW,DF-FW,4,139,2,2,0,,0
 issa-kabore,Issa Kaboré,DF,ousmane-camara,Ousmane Camara,FW,DF-FW,4,139,2,2,0,,0
-arsene-kouassi,Arsène Kouassi,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,2,139,1,3,-2,,0
+arsene-kouassi,Arsène Kouassi,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,2,139,1,3,-2,,0
 djibril-ouattara,Djibril Ouattara,FW,herve-koffi,Hervé Koffi,GK,GK-FW,3,138,2,1,1,,0
 nasser-djiga,Nasser Djiga,DF,trova-boni,Trova Boni,DF,DF-DF,3,138,0,3,-3,,0
 cyriaque-irie,Cyriaque Irié,FW,lassina-traore,Lassina Traoré,FW,FW-FW,4,138,3,2,1,,0
@@ -428,10 +428,10 @@ ousmane-camara,Ousmane Camara,FW,sacha-banse,Sacha Bansé,MF,MF-FW,3,131,1,2,-1,
 ousmane-camara,Ousmane Camara,FW,steeve-yago,Steeve Yago,DF,DF-FW,3,131,1,2,-1,,0
 ismahila-ouedraogo,Ismahila Ouédraogo,MF,sacha-banse,Sacha Bansé,MF,MF-MF,2,131,2,0,2,,0
 georgi-minoungou,Georgi Minoungou,FW,nasser-djiga,Nasser Djiga,DF,DF-FW,2,130,2,1,1,,0
-aboubacar-camara,Aboubacar Camara,MF,arsene-kouassi,Arsène Kouassi,DF,DF-MF,3,130,4,0,4,,0
-aboubacar-camara,Aboubacar Camara,MF,edmond-tapsoba,Edmond Tapsoba,DF,DF-MF,3,130,4,0,4,,0
-aboubacar-camara,Aboubacar Camara,MF,herve-koffi,Hervé Koffi,GK,GK-MF,3,130,4,0,4,,0
-aboubacar-camara,Aboubacar Camara,MF,nasser-djiga,Nasser Djiga,DF,DF-MF,3,130,4,0,4,,0
+aboubacar-camara,Aboubacar Camara,FW,arsene-kouassi,Arsène Kouassi,DF,DF-FW,3,130,4,0,4,,0
+aboubacar-camara,Aboubacar Camara,FW,edmond-tapsoba,Edmond Tapsoba,DF,DF-FW,3,130,4,0,4,,0
+aboubacar-camara,Aboubacar Camara,FW,herve-koffi,Hervé Koffi,GK,GK-FW,3,130,4,0,4,,0
+aboubacar-camara,Aboubacar Camara,FW,nasser-djiga,Nasser Djiga,DF,DF-FW,3,130,4,0,4,,0
 hassane-bande,Hassane Bandé,FW,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-FW,4,129,2,1,1,,0
 georgi-minoungou,Georgi Minoungou,FW,pierre-landry-kabore,Pierre Landry Kaboré,FW,FW-FW,6,129,5,1,4,,0
 farid-ouedraogo,Farid Ouédraogo,GK,ismahila-ouedraogo,Ismahila Ouédraogo,MF,GK-MF,2,128,3,3,0,,0
@@ -442,7 +442,7 @@ adamo-nagalo,Adamo Nagalo,DF,cyriaque-irie,Cyriaque Irié,FW,DF-FW,2,126,0,3,-3,
 issoufou-dayo,Issoufou Dayo,DF,nasser-djiga,Nasser Djiga,DF,DF-DF,3,125,1,4,-3,,0
 edmond-tapsoba,Edmond Tapsoba,DF,zakaria-sanogo,Zakaria Sanogo,FW,DF-FW,4,124,1,4,-3,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,2,124,3,3,0,,0
-kilian-nikiema,Kilian Nikiéma,GK,ousseni-bouda,Ousseni Bouda,FW,GK-FW,4,124,3,4,-1,,0
+kilian-nikiema,Kilian Nikiema,GK,ousseni-bouda,Ousseni Bouda,FW,GK-FW,4,124,3,4,-1,,0
 steeve-yago,Steeve Yago,DF,trova-boni,Trova Boni,DF,DF-DF,3,124,0,2,-2,,0
 cyriaque-irie,Cyriaque Irié,FW,josue-tiendrebeogo,Josué Tiendrébéogo,MF,MF-FW,3,124,4,1,3,,0
 dramane-salou,Dramane Salou,MF,issoufou-dayo,Issoufou Dayo,DF,DF-MF,3,123,1,1,0,,0
@@ -464,16 +464,16 @@ hassane-bande,Hassane Bandé,FW,ousseni-bouda,Ousseni Bouda,FW,FW-FW,2,114,0,2,-
 cyriaque-irie,Cyriaque Irié,FW,georgi-minoungou,Georgi Minoungou,FW,FW-FW,4,114,3,0,3,,0
 dango-ouattara,Dango Ouattara,FW,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-FW,2,114,2,0,2,,0
 ismahila-ouedraogo,Ismahila Ouédraogo,MF,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-MF,2,114,2,0,2,,0
-cyrille-bayala,Cyrille Bayala,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,2,113,0,2,-2,,0
+cyrille-bayala,Cyrille Bayala,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,2,113,0,2,-2,,0
 georgi-minoungou,Georgi Minoungou,FW,josue-tiendrebeogo,Josué Tiendrébéogo,MF,MF-FW,4,113,5,1,4,,0
 hassane-bande,Hassane Bandé,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,2,112,1,0,1,,0
-aboubacar-camara,Aboubacar Camara,MF,ousseni-bouda,Ousseni Bouda,FW,MF-FW,3,112,3,0,3,,0
+aboubacar-camara,Aboubacar Camara,FW,ousseni-bouda,Ousseni Bouda,FW,FW-FW,3,112,3,0,3,,0
 adamo-nagalo,Adamo Nagalo,DF,dramane-salou,Dramane Salou,MF,DF-MF,2,111,0,1,-1,,0
 dramane-salou,Dramane Salou,MF,mohamed-konate,Mohamed Konaté,FW,MF-FW,2,111,0,1,-1,,0
 ousmane-camara,Ousmane Camara,FW,saidou-simpore,Saïdou Simporé,DF,DF-FW,4,111,2,2,0,,0
 djibril-ouattara,Djibril Ouattara,FW,farid-ouedraogo,Farid Ouédraogo,GK,GK-FW,2,110,4,4,0,,0
 adamo-nagalo,Adamo Nagalo,DF,nasser-djiga,Nasser Djiga,DF,DF-DF,2,110,2,2,0,,0
-georgi-minoungou,Georgi Minoungou,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,3,108,1,2,-1,,0
+georgi-minoungou,Georgi Minoungou,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,3,108,1,2,-1,,0
 blati-toure,Blati Touré,MF,mamady-bangre,Mamady Bangré,FW,MF-FW,3,107,1,2,-1,,0
 edmond-tapsoba,Edmond Tapsoba,DF,mamady-bangre,Mamady Bangré,FW,DF-FW,3,107,1,2,-1,,0
 arsene-kouassi,Arsène Kouassi,DF,stephane-aziz-ki,Stephane Aziz Ki,MF,DF-MF,2,107,3,1,2,,0
@@ -504,22 +504,22 @@ issoufou-dayo,Issoufou Dayo,DF,patrick-malo,Patrick Malo,DF,DF-DF,1,98,1,2,-1,,0
 issoufou-dayo,Issoufou Dayo,DF,zakaria-sanogo,Zakaria Sanogo,FW,DF-FW,4,98,1,3,-2,,0
 patrick-malo,Patrick Malo,DF,steeve-yago,Steeve Yago,DF,DF-DF,1,98,1,2,-1,,0
 farid-ouedraogo,Farid Ouédraogo,GK,soumaila-ouattara,Soumaïla Ouattara,DF,GK-DF,1,98,3,3,0,,0
-adama-guira,Adama Guira,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,1,98,1,3,-2,,0
+adama-guira,Adama Guira,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,1,98,1,3,-2,,0
 edmond-tapsoba,Edmond Tapsoba,DF,pakwo-gnanou,Pakwo Gnanou,DF,DF-DF,2,98,1,2,-1,,0
 cyrille-bayala,Cyrille Bayala,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,1,97,1,0,1,,0
 abdoul-guiebre,Abdoul Guiebre,DF,mamady-bangre,Mamady Bangré,FW,DF-FW,2,97,1,0,1,,0
 abdoul-guiebre,Abdoul Guiebre,DF,dramane-salou,Dramane Salou,MF,DF-MF,1,96,0,0,0,,0
 adama-guira,Adama Guira,MF,dramane-salou,Dramane Salou,MF,MF-MF,1,96,0,0,0,,0
 adamo-nagalo,Adamo Nagalo,DF,arthur-zagre,Arthur Zagré,DF,DF-DF,1,96,0,3,-3,,0
-arthur-zagre,Arthur Zagré,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,1,96,0,3,-3,,0
+arthur-zagre,Arthur Zagré,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,1,96,0,3,-3,,0
 farid-ouedraogo,Farid Ouédraogo,GK,nasser-djiga,Nasser Djiga,DF,GK-DF,1,95,0,3,-3,,0
 abdoul-ayinde,Abdoul Ayinde,DF,josue-tiendrebeogo,Josué Tiendrébéogo,MF,DF-MF,1,95,6,0,6,,0
 abdoul-ayinde,Abdoul Ayinde,DF,saidou-simpore,Saïdou Simporé,DF,DF-DF,1,95,6,0,6,,0
 cyrille-bayala,Cyrille Bayala,FW,farid-ouedraogo,Farid Ouédraogo,GK,GK-FW,2,94,1,1,0,,0
 mohamed-konate,Mohamed Konaté,FW,soumaila-ouattara,Soumaïla Ouattara,DF,DF-FW,3,94,0,1,-1,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,herve-koffi,Hervé Koffi,GK,GK-MF,1,94,2,0,2,,0
-abdoul-bandaogo,Abdoul Bandaogo,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,1,94,3,1,2,,0
-abdoul-guiebre,Abdoul Guiebre,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,1,94,3,1,2,,0
+abdoul-bandaogo,Abdoul Bandaogo,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,1,94,3,1,2,,0
+abdoul-guiebre,Abdoul Guiebre,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,1,94,3,1,2,,0
 blati-toure,Blati Touré,MF,nasser-djiga,Nasser Djiga,DF,DF-MF,3,94,1,3,-2,,0
 gustavo-sangare,Gustavo Sangaré,MF,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-MF,1,94,0,1,-1,,0
 adamo-nagalo,Adamo Nagalo,DF,raouf-memel-dao,Raouf Memel Dao,MF,DF-MF,1,94,0,2,-2,,0
@@ -528,8 +528,8 @@ edmond-tapsoba,Edmond Tapsoba,DF,raouf-memel-dao,Raouf Memel Dao,MF,DF-MF,1,94,0
 herve-koffi,Hervé Koffi,GK,raouf-memel-dao,Raouf Memel Dao,MF,GK-MF,1,94,0,2,-2,,0
 issa-kabore,Issa Kaboré,DF,raouf-memel-dao,Raouf Memel Dao,MF,DF-MF,1,94,0,2,-2,,0
 raouf-memel-dao,Raouf Memel Dao,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,1,94,0,2,-2,,0
-aboubacar-camara,Aboubacar Camara,MF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-MF,2,94,3,0,3,,0
-aboubacar-camara,Aboubacar Camara,MF,sacha-banse,Sacha Bansé,MF,MF-MF,2,94,3,0,3,,0
+aboubacar-camara,Aboubacar Camara,FW,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-FW,2,94,3,0,3,,0
+aboubacar-camara,Aboubacar Camara,FW,sacha-banse,Sacha Bansé,MF,MF-FW,2,94,3,0,3,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,herve-koffi,Hervé Koffi,GK,GK-FW,2,93,4,0,4,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,lassina-traore,Lassina Traoré,FW,FW-FW,2,93,4,0,4,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,nasser-djiga,Nasser Djiga,DF,DF-FW,2,93,4,0,4,,0
@@ -537,14 +537,14 @@ herve-koffi,Hervé Koffi,GK,ousmane-camara,Ousmane Camara,FW,GK-FW,2,93,2,1,1,,0
 ousmane-camara,Ousmane Camara,FW,trova-boni,Trova Boni,DF,DF-FW,3,93,0,2,-2,,0
 farid-ouedraogo,Farid Ouédraogo,GK,ousmane-camara,Ousmane Camara,FW,GK-FW,3,93,0,2,-2,,0
 issoufou-dayo,Issoufou Dayo,DF,ousmane-camara,Ousmane Camara,FW,DF-FW,3,93,0,2,-2,,0
-kilian-nikiema,Kilian Nikiéma,GK,mohamed-zougrana,Mohamed Zougrana,MF,GK-MF,2,93,2,0,2,,0
+kilian-nikiema,Kilian Nikiema,GK,mohamed-zougrana,Mohamed Zougrana,MF,GK-MF,2,93,2,0,2,,0
 bachirou-yameogo,Bachirou Yaméogo,DF,donatien-bama,Donatien Bama,DF,DF-DF,1,93,0,7,-7,,0
 bachirou-yameogo,Bachirou Yaméogo,DF,razack-guira,Razack Guira,GK,GK-DF,1,93,0,7,-7,,0
 donatien-bama,Donatien Bama,DF,razack-guira,Razack Guira,GK,GK-DF,1,93,0,7,-7,,0
 blati-toure,Blati Touré,MF,ousseni-bouda,Ousseni Bouda,FW,MF-FW,4,92,3,4,-1,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,cedric-badolo,Cedric Badolo,MF,MF-FW,3,92,1,1,0,,0
 steeve-yago,Steeve Yago,DF,valentin-nouma,Valentin Nouma,DF,DF-DF,2,92,2,3,-1,,0
-kilian-nikiema,Kilian Nikiéma,GK,nasser-djiga,Nasser Djiga,DF,GK-DF,1,92,1,2,-1,,0
+kilian-nikiema,Kilian Nikiema,GK,nasser-djiga,Nasser Djiga,DF,GK-DF,1,92,1,2,-1,,0
 mohamed-zougrana,Mohamed Zougrana,MF,pierre-landry-kabore,Pierre Landry Kaboré,FW,MF-FW,3,92,3,1,2,,0
 issoufou-dayo,Issoufou Dayo,DF,valentin-nouma,Valentin Nouma,DF,DF-DF,2,91,0,4,-4,,0
 georgi-minoungou,Georgi Minoungou,FW,mohamed-konate,Mohamed Konaté,FW,FW-FW,4,91,1,2,-1,,0
@@ -560,7 +560,7 @@ arsene-kouassi,Arsène Kouassi,DF,moise-elohim-kabore,Moise Elohim Kaboré,FW,DF
 herve-koffi,Hervé Koffi,GK,moise-elohim-kabore,Moise Elohim Kaboré,FW,GK-FW,4,89,2,1,1,,0
 moise-elohim-kabore,Moise Elohim Kaboré,FW,nasser-djiga,Nasser Djiga,DF,DF-FW,4,89,2,1,1,,0
 georgi-minoungou,Georgi Minoungou,FW,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-FW,3,88,3,3,0,,0
-aboubacar-camara,Aboubacar Camara,MF,lassina-traore,Lassina Traoré,FW,MF-FW,3,88,3,0,3,,0
+aboubacar-camara,Aboubacar Camara,FW,lassina-traore,Lassina Traoré,FW,FW-FW,3,88,3,0,3,,0
 adama-guira,Adama Guira,MF,djibril-ouattara,Djibril Ouattara,FW,MF-FW,2,86,2,0,2,,0
 abdoul-ayinde,Abdoul Ayinde,DF,herve-koffi,Hervé Koffi,GK,GK-DF,1,86,5,0,5,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,arsene-kouassi,Arsène Kouassi,DF,DF-FW,3,86,1,0,1,,0
@@ -575,7 +575,7 @@ ismahila-ouedraogo,Ismahila Ouédraogo,MF,rachid-kouda,Rachid Kouda,MF,MF-MF,2,8
 ousseni-bouda,Ousseni Bouda,FW,rachid-kouda,Rachid Kouda,MF,MF-FW,2,84,2,1,1,,0
 pierre-landry-kabore,Pierre Landry Kaboré,FW,saidou-simpore,Saïdou Simporé,DF,DF-FW,5,83,2,2,0,,0
 mohamed-ouedraogo,Mohamed Ouédraogo,DF,mohamed-zougrana,Mohamed Zougrana,MF,DF-MF,1,83,2,0,2,,0
-ismahila-ouedraogo,Ismahila Ouédraogo,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,1,82,1,0,1,,0
+ismahila-ouedraogo,Ismahila Ouédraogo,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,1,82,1,0,1,,0
 mohamed-konate,Mohamed Konaté,FW,zakaria-sanogo,Zakaria Sanogo,FW,FW-FW,3,81,0,1,-1,,0
 mohamed-konate,Mohamed Konaté,FW,trova-boni,Trova Boni,DF,DF-FW,2,81,0,2,-2,,0
 georgi-minoungou,Georgi Minoungou,FW,gustavo-sangare,Gustavo Sangaré,MF,MF-FW,2,81,0,2,-2,,0
@@ -592,7 +592,7 @@ cedric-badolo,Cedric Badolo,MF,trova-boni,Trova Boni,DF,DF-MF,2,77,0,1,-1,,0
 josue-tiendrebeogo,Josué Tiendrébéogo,MF,ousmane-camara,Ousmane Camara,FW,MF-FW,2,77,0,2,-2,,0
 hassane-bande,Hassane Bandé,FW,mohamed-zougrana,Mohamed Zougrana,MF,MF-FW,2,77,1,2,-1,,0
 mohamed-zougrana,Mohamed Zougrana,MF,nasser-djiga,Nasser Djiga,DF,DF-MF,2,77,1,2,-1,,0
-aboubacar-camara,Aboubacar Camara,MF,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-MF,2,77,3,0,3,,0
+aboubacar-camara,Aboubacar Camara,FW,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-FW,2,77,3,0,3,,0
 farid-ouedraogo,Farid Ouédraogo,GK,valentin-nouma,Valentin Nouma,DF,GK-DF,1,76,0,3,-3,,0
 hassane-bande,Hassane Bandé,FW,valentin-nouma,Valentin Nouma,DF,DF-FW,1,76,0,3,-3,,0
 josue-tiendrebeogo,Josué Tiendrébéogo,MF,valentin-nouma,Valentin Nouma,DF,DF-MF,1,76,0,3,-3,,0
@@ -612,7 +612,7 @@ cyrille-bayala,Cyrille Bayala,FW,patrick-malo,Patrick Malo,DF,DF-FW,1,74,1,2,-1,
 gustavo-sangare,Gustavo Sangaré,MF,sacha-banse,Sacha Bansé,MF,MF-MF,3,74,0,3,-3,,0
 abdoul-ayinde,Abdoul Ayinde,DF,bertrand-traore,Bertrand Traoré,FW,DF-FW,1,74,1,0,1,,0
 abdoul-ayinde,Abdoul Ayinde,DF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,DF-MF,1,74,1,0,1,,0
-abdoul-ayinde,Abdoul Ayinde,DF,kilian-nikiema,Kilian Nikiéma,GK,GK-DF,1,74,1,0,1,,0
+abdoul-ayinde,Abdoul Ayinde,DF,kilian-nikiema,Kilian Nikiema,GK,GK-DF,1,74,1,0,1,,0
 bertrand-traore,Bertrand Traoré,FW,zakaria-sanogo,Zakaria Sanogo,FW,FW-FW,4,73,1,3,-2,,0
 adamo-nagalo,Adamo Nagalo,DF,mamady-bangre,Mamady Bangré,FW,DF-FW,1,73,0,0,0,,0
 dramane-salou,Dramane Salou,MF,gustavo-sangare,Gustavo Sangaré,MF,MF-MF,1,73,0,0,0,,0
@@ -623,7 +623,7 @@ cyriaque-irie,Cyriaque Irié,FW,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-FW,2,73,
 adamo-nagalo,Adamo Nagalo,DF,lohann-doucet,Lohann Doucet,MF,DF-MF,1,73,0,2,-2,,0
 arthur-zagre,Arthur Zagré,DF,mohamed-konate,Mohamed Konaté,FW,DF-FW,1,73,0,2,-2,,0
 dango-ouattara,Dango Ouattara,FW,lohann-doucet,Lohann Doucet,MF,MF-FW,1,73,0,2,-2,,0
-kilian-nikiema,Kilian Nikiéma,GK,lohann-doucet,Lohann Doucet,MF,GK-MF,1,73,0,2,-2,,0
+kilian-nikiema,Kilian Nikiema,GK,lohann-doucet,Lohann Doucet,MF,GK-MF,1,73,0,2,-2,,0
 lohann-doucet,Lohann Doucet,MF,mohamed-konate,Mohamed Konaté,FW,MF-FW,1,73,0,2,-2,,0
 cedric-badolo,Cedric Badolo,MF,dramane-salou,Dramane Salou,MF,MF-MF,2,72,0,1,-1,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,sacha-banse,Sacha Bansé,MF,MF-FW,2,72,3,0,3,,0
@@ -649,12 +649,12 @@ arthur-zagre,Arthur Zagré,DF,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-DF,1,
 arthur-zagre,Arthur Zagré,DF,sacha-banse,Sacha Bansé,MF,DF-MF,1,67,0,0,0,,0
 gustavo-sangare,Gustavo Sangaré,MF,zakaria-sanogo,Zakaria Sanogo,FW,MF-FW,3,66,1,3,-2,,0
 lohann-doucet,Lohann Doucet,MF,moise-elohim-kabore,Moise Elohim Kaboré,FW,MF-FW,3,66,1,0,1,,0
-aboubacar-camara,Aboubacar Camara,MF,lohann-doucet,Lohann Doucet,MF,MF-MF,2,66,2,0,2,,0
-abdoul-tapsoba,Abdoul Tapsoba,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,2,65,1,1,0,,0
+aboubacar-camara,Aboubacar Camara,FW,lohann-doucet,Lohann Doucet,MF,MF-FW,2,66,2,0,2,,0
+abdoul-tapsoba,Abdoul Tapsoba,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,2,65,1,1,0,,0
 mohamed-konate,Mohamed Konaté,FW,ousmane-camara,Ousmane Camara,FW,FW-FW,3,65,0,1,-1,,0
 lassina-traore,Lassina Traoré,FW,trova-boni,Trova Boni,DF,DF-FW,2,65,0,2,-2,,0
 gustavo-sangare,Gustavo Sangaré,MF,ousseni-bouda,Ousseni Bouda,FW,MF-FW,2,64,2,3,-1,,0
-aboubacar-camara,Aboubacar Camara,MF,dango-ouattara,Dango Ouattara,FW,MF-FW,1,64,2,0,2,,0
+aboubacar-camara,Aboubacar Camara,FW,dango-ouattara,Dango Ouattara,FW,FW-FW,1,64,2,0,2,,0
 josue-tiendrebeogo,Josué Tiendrébéogo,MF,pierre-landry-kabore,Pierre Landry Kaboré,FW,MF-FW,3,63,4,1,3,,0
 mohamed-zougrana,Mohamed Zougrana,MF,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-MF,1,63,0,0,0,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,lassina-traore,Lassina Traoré,FW,FW-FW,1,63,0,0,0,,0
@@ -692,7 +692,7 @@ lohann-doucet,Lohann Doucet,MF,rachid-kouda,Rachid Kouda,MF,MF-MF,2,56,1,0,1,,0
 mohamed-ouedraogo,Mohamed Ouédraogo,DF,ousmane-camara,Ousmane Camara,FW,DF-FW,2,55,1,1,0,,0
 issa-kabore,Issa Kaboré,DF,moise-elohim-kabore,Moise Elohim Kaboré,FW,DF-FW,2,54,0,0,0,,0
 abdoul-guiebre,Abdoul Guiebre,DF,ousseni-bouda,Ousseni Bouda,FW,DF-FW,2,53,3,1,2,,0
-kilian-nikiema,Kilian Nikiéma,GK,pierre-landry-kabore,Pierre Landry Kaboré,FW,GK-FW,3,53,1,1,0,,0
+kilian-nikiema,Kilian Nikiema,GK,pierre-landry-kabore,Pierre Landry Kaboré,FW,GK-FW,3,53,1,1,0,,0
 arthur-zagre,Arthur Zagré,DF,moise-elohim-kabore,Moise Elohim Kaboré,FW,DF-FW,2,53,1,1,0,,0
 hassane-bande,Hassane Bandé,FW,zakaria-sanogo,Zakaria Sanogo,FW,FW-FW,3,52,0,2,-2,,0
 issoufou-dayo,Issoufou Dayo,DF,trova-boni,Trova Boni,DF,DF-DF,2,52,0,1,-1,,0
@@ -727,7 +727,7 @@ abdoul-yoda,Abdoul Yoda,MF,issoufou-dayo,Issoufou Dayo,DF,DF-MF,1,47,2,0,2,,0
 abdoul-yoda,Abdoul Yoda,MF,josue-tiendrebeogo,Josué Tiendrébéogo,MF,MF-MF,1,47,2,0,2,,0
 abdoul-yoda,Abdoul Yoda,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,1,47,2,0,2,,0
 adamo-nagalo,Adamo Nagalo,DF,pakwo-gnanou,Pakwo Gnanou,DF,DF-DF,1,47,0,1,-1,,0
-kilian-nikiema,Kilian Nikiéma,GK,pakwo-gnanou,Pakwo Gnanou,DF,GK-DF,1,47,0,1,-1,,0
+kilian-nikiema,Kilian Nikiema,GK,pakwo-gnanou,Pakwo Gnanou,DF,GK-DF,1,47,0,1,-1,,0
 ismahila-ouedraogo,Ismahila Ouédraogo,MF,moise-elohim-kabore,Moise Elohim Kaboré,FW,MF-FW,2,47,1,1,0,,0
 bachirou-yameogo,Bachirou Yaméogo,DF,fadil-adama-yassir-barro,Fadil Adama Yassir Barro,DF,DF-DF,1,47,0,2,-2,,0
 bachirou-yameogo,Bachirou Yaméogo,DF,mohamed-zongo,Mohamed Zongo,MF,DF-MF,1,47,0,2,-2,,0
@@ -776,7 +776,7 @@ arsene-kouassi,Arsène Kouassi,DF,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-DF,
 arthur-zagre,Arthur Zagré,DF,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-DF,1,43,0,2,-2,,0
 lohann-doucet,Lohann Doucet,MF,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-MF,1,43,0,2,-2,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,cedric-badolo,Cedric Badolo,MF,MF-MF,2,42,4,1,3,,0
-aboubacar-camara,Aboubacar Camara,MF,moise-elohim-kabore,Moise Elohim Kaboré,FW,MF-FW,2,42,1,0,1,,0
+aboubacar-camara,Aboubacar Camara,FW,moise-elohim-kabore,Moise Elohim Kaboré,FW,FW-FW,2,42,1,0,1,,0
 adama-guira,Adama Guira,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,1,41,0,1,-1,,0
 saidou-simpore,Saïdou Simporé,DF,soumaila-ouattara,Soumaïla Ouattara,DF,DF-DF,1,41,0,1,-1,,0
 saidou-simpore,Saïdou Simporé,DF,zakaria-sanogo,Zakaria Sanogo,FW,DF-FW,1,41,0,1,-1,,0
@@ -801,8 +801,8 @@ eric-traore,Eric Traoré,FW,hassane-bande,Hassane Bandé,FW,FW-FW,1,37,0,0,0,,0
 dramane-salou,Dramane Salou,MF,edmond-tapsoba,Edmond Tapsoba,DF,DF-MF,3,37,1,1,0,,0
 dramane-salou,Dramane Salou,MF,saidou-simpore,Saïdou Simporé,DF,DF-MF,3,37,1,1,0,,0
 georgi-minoungou,Georgi Minoungou,FW,moise-elohim-kabore,Moise Elohim Kaboré,FW,FW-FW,2,36,1,0,1,,0
-aboubacar-camara,Aboubacar Camara,MF,arthur-zagre,Arthur Zagré,DF,DF-MF,1,36,1,0,1,,0
-aboubacar-camara,Aboubacar Camara,MF,issa-kabore,Issa Kaboré,DF,DF-MF,1,36,1,0,1,,0
+aboubacar-camara,Aboubacar Camara,FW,arthur-zagre,Arthur Zagré,DF,DF-FW,1,36,1,0,1,,0
+aboubacar-camara,Aboubacar Camara,FW,issa-kabore,Issa Kaboré,DF,DF-FW,1,36,1,0,1,,0
 ousseni-bouda,Ousseni Bouda,FW,stephane-aziz-ki,Stephane Aziz Ki,MF,MF-FW,2,35,1,0,1,,0
 alane-moussa-ky,Alane Moussa Ky,MF,bachirou-yameogo,Bachirou Yaméogo,DF,DF-MF,1,35,0,1,-1,,0
 alane-moussa-ky,Alane Moussa Ky,MF,donatien-bama,Donatien Bama,DF,DF-MF,1,35,0,1,-1,,0
@@ -828,7 +828,7 @@ ousmane-camara,Ousmane Camara,FW,razack-guira,Razack Guira,GK,GK-FW,1,35,0,1,-1,
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,ousmane-camara,Ousmane Camara,FW,FW-FW,2,34,2,0,2,,0
 pakwo-gnanou,Pakwo Gnanou,DF,rachid-kouda,Rachid Kouda,MF,DF-MF,1,34,1,1,0,,0
 dango-ouattara,Dango Ouattara,FW,zakaria-sanogo,Zakaria Sanogo,FW,FW-FW,2,33,0,0,0,,0
-kilian-nikiema,Kilian Nikiéma,GK,mamady-bangre,Mamady Bangré,FW,GK-FW,1,33,0,2,-2,,0
+kilian-nikiema,Kilian Nikiema,GK,mamady-bangre,Mamady Bangré,FW,GK-FW,1,33,0,2,-2,,0
 dramane-salou,Dramane Salou,MF,ousseni-bouda,Ousseni Bouda,FW,MF-FW,2,33,0,0,0,,0
 lohann-doucet,Lohann Doucet,MF,pakwo-gnanou,Pakwo Gnanou,DF,DF-MF,2,33,0,0,0,,0
 pakwo-gnanou,Pakwo Gnanou,DF,pierre-landry-kabore,Pierre Landry Kaboré,FW,DF-FW,2,32,0,1,-1,,0
@@ -859,7 +859,7 @@ moise-elohim-kabore,Moise Elohim Kaboré,FW,pierre-landry-kabore,Pierre Landry K
 fadil-adama-yassir-barro,Fadil Adama Yassir Barro,DF,papus-ouattara,Papus Ouattara,FW,DF-FW,1,30,0,1,-1,,0
 mohamed-zongo,Mohamed Zongo,MF,papus-ouattara,Papus Ouattara,FW,MF-FW,1,30,0,1,-1,,0
 nouhoum-kone,Nouhoum Koné,MF,papus-ouattara,Papus Ouattara,FW,MF-FW,1,30,0,1,-1,,0
-aboubacar-camara,Aboubacar Camara,MF,georgi-minoungou,Georgi Minoungou,FW,MF-FW,1,30,1,0,1,,0
+aboubacar-camara,Aboubacar Camara,FW,georgi-minoungou,Georgi Minoungou,FW,FW-FW,1,30,1,0,1,,0
 georgi-minoungou,Georgi Minoungou,FW,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-FW,1,30,1,0,1,,0
 georgi-minoungou,Georgi Minoungou,FW,sacha-banse,Sacha Bansé,MF,MF-FW,1,30,1,0,1,,0
 lohann-doucet,Lohann Doucet,MF,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-MF,1,30,1,0,1,,0
@@ -931,7 +931,7 @@ dango-ouattara,Dango Ouattara,FW,rachid-kouda,Rachid Kouda,MF,MF-FW,1,19,0,1,-1,
 mohamed-ouedraogo,Mohamed Ouédraogo,DF,trova-boni,Trova Boni,DF,DF-DF,1,18,0,1,-1,,0
 ousseni-bouda,Ousseni Bouda,FW,trova-boni,Trova Boni,DF,DF-FW,1,18,0,1,-1,,0
 saidou-simpore,Saïdou Simporé,DF,trova-boni,Trova Boni,DF,DF-DF,1,18,0,1,-1,,0
-josue-tiendrebeogo,Josué Tiendrébéogo,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,1,18,0,0,0,,0
+josue-tiendrebeogo,Josué Tiendrébéogo,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,1,18,0,0,0,,0
 alane-moussa-ky,Alane Moussa Ky,MF,papus-ouattara,Papus Ouattara,FW,MF-FW,1,18,0,0,0,,0
 mikael-coulibaly,Mikael Coulibaly,DF,papus-ouattara,Papus Ouattara,FW,DF-FW,1,18,0,0,0,,0
 ousmane-camara,Ousmane Camara,FW,papus-ouattara,Papus Ouattara,FW,FW-FW,1,18,0,0,0,,0
@@ -945,7 +945,7 @@ mohamed-zongo,Mohamed Zongo,MF,razack-sanou,Razack Sanou,FW,MF-FW,1,17,0,1,-1,,0
 nouhoum-kone,Nouhoum Koné,MF,razack-sanou,Razack Sanou,FW,MF-FW,1,17,0,1,-1,,0
 ousmane-camara,Ousmane Camara,FW,razack-sanou,Razack Sanou,FW,FW-FW,1,17,0,1,-1,,0
 razack-guira,Razack Guira,GK,razack-sanou,Razack Sanou,FW,GK-FW,1,17,0,1,-1,,0
-aboubacar-camara,Aboubacar Camara,MF,pakwo-gnanou,Pakwo Gnanou,DF,DF-MF,1,17,0,0,0,,0
+aboubacar-camara,Aboubacar Camara,FW,pakwo-gnanou,Pakwo Gnanou,DF,DF-FW,1,17,0,0,0,,0
 pakwo-gnanou,Pakwo Gnanou,DF,sacha-banse,Sacha Bansé,MF,DF-MF,1,17,0,0,0,,0
 adamo-nagalo,Adamo Nagalo,DF,valentin-nouma,Valentin Nouma,DF,DF-DF,1,16,2,0,2,,0
 bertrand-traore,Bertrand Traoré,FW,valentin-nouma,Valentin Nouma,DF,DF-FW,1,16,2,0,2,,0
@@ -957,7 +957,7 @@ abdoul-tapsoba,Abdoul Tapsoba,FW,pierre-landry-kabore,Pierre Landry Kaboré,FW,F
 chec-bebel-doumbia,Chec Bebel Doumbia,MF,edmond-tapsoba,Edmond Tapsoba,DF,DF-MF,1,16,0,0,0,,0
 adama-guira,Adama Guira,MF,valentin-nouma,Valentin Nouma,DF,DF-MF,1,15,0,1,-1,,0
 cyrille-bayala,Cyrille Bayala,FW,valentin-nouma,Valentin Nouma,DF,DF-FW,1,15,0,1,-1,,0
-kilian-nikiema,Kilian Nikiéma,GK,valentin-nouma,Valentin Nouma,DF,GK-DF,1,15,0,1,-1,,0
+kilian-nikiema,Kilian Nikiema,GK,valentin-nouma,Valentin Nouma,DF,GK-DF,1,15,0,1,-1,,0
 mamady-bangre,Mamady Bangré,FW,valentin-nouma,Valentin Nouma,DF,DF-FW,1,15,0,1,-1,,0
 dramane-salou,Dramane Salou,MF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-MF,1,15,0,1,-1,,0
 cedric-badolo,Cedric Badolo,MF,hamed-blakiss-ouattara,Hamed Blakiss Ouattara,FW,MF-FW,1,15,0,0,0,,0
@@ -988,7 +988,7 @@ issoufou-dayo,Issoufou Dayo,DF,moise-elohim-kabore,Moise Elohim Kaboré,FW,DF-FW
 issoufou-dayo,Issoufou Dayo,DF,pakwo-gnanou,Pakwo Gnanou,DF,DF-DF,1,15,1,0,1,,0
 issoufou-dayo,Issoufou Dayo,DF,rachid-kouda,Rachid Kouda,MF,DF-MF,1,15,1,0,1,,0
 abdoul-kader-ouattara,Abdoul Kader Ouattara,FW,ousseni-bouda,Ousseni Bouda,FW,FW-FW,1,13,1,0,1,,0
-cyriaque-irie,Cyriaque Irié,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,1,13,0,0,0,,0
+cyriaque-irie,Cyriaque Irié,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,1,13,0,0,0,,0
 djibril-ouattara,Djibril Ouattara,FW,zakaria-sanogo,Zakaria Sanogo,FW,FW-FW,1,12,1,1,0,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,ismahila-ouedraogo,Ismahila Ouédraogo,MF,MF-MF,1,12,1,0,1,,0
 abdoul-bandaogo,Abdoul Bandaogo,MF,steeve-yago,Steeve Yago,DF,DF-MF,1,12,1,0,1,,0
@@ -1002,7 +1002,7 @@ jack-diarra,Jack Diarra,FW,mohamed-zongo,Mohamed Zongo,MF,MF-FW,1,12,0,1,-1,,0
 jack-diarra,Jack Diarra,FW,nouhoum-kone,Nouhoum Koné,MF,MF-FW,1,12,0,1,-1,,0
 mohamed-zongo,Mohamed Zongo,MF,moumoune-diallo,Moumoune Diallo,DF,DF-MF,1,12,0,1,-1,,0
 moumoune-diallo,Moumoune Diallo,DF,nouhoum-kone,Nouhoum Koné,MF,DF-MF,1,12,0,1,-1,,0
-abdoul-tapsoba,Abdoul Tapsoba,FW,aboubacar-camara,Aboubacar Camara,MF,MF-FW,1,12,1,0,1,,0
+abdoul-tapsoba,Abdoul Tapsoba,FW,aboubacar-camara,Aboubacar Camara,FW,FW-FW,1,12,1,0,1,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,georgi-minoungou,Georgi Minoungou,FW,FW-FW,1,12,1,0,1,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,DF-FW,1,12,1,0,1,,0
 abdoul-tapsoba,Abdoul Tapsoba,FW,moise-elohim-kabore,Moise Elohim Kaboré,FW,FW-FW,1,12,1,0,1,,0
@@ -1010,7 +1010,7 @@ mamoutou-ouedraogo,Mamoutou Ouédraogo,DF,moise-elohim-kabore,Moise Elohim Kabor
 moise-elohim-kabore,Moise Elohim Kaboré,FW,sacha-banse,Sacha Bansé,MF,MF-FW,1,12,1,0,1,,0
 adamo-nagalo,Adamo Nagalo,DF,hassim-traore,Hassim Traore,FW,DF-FW,1,10,0,1,-1,,0
 edmond-tapsoba,Edmond Tapsoba,DF,hassim-traore,Hassim Traore,FW,DF-FW,1,10,0,1,-1,,0
-hassim-traore,Hassim Traore,FW,kilian-nikiema,Kilian Nikiéma,GK,GK-FW,1,10,0,1,-1,,0
+hassim-traore,Hassim Traore,FW,kilian-nikiema,Kilian Nikiema,GK,GK-FW,1,10,0,1,-1,,0
 hassim-traore,Hassim Traore,FW,mohamed-konate,Mohamed Konaté,FW,FW-FW,1,10,0,1,-1,,0
 hassim-traore,Hassim Traore,FW,mohamed-ouedraogo,Mohamed Ouédraogo,DF,DF-FW,1,10,0,1,-1,,0
 hassim-traore,Hassim Traore,FW,sacha-banse,Sacha Bansé,MF,MF-FW,1,10,0,1,-1,,0
@@ -1067,8 +1067,8 @@ ousmane-camara,Ousmane Camara,FW,salif-tietietta,Salif Tietietta,FW,FW-FW,1,8,0,
 razack-guira,Razack Guira,GK,salif-tietietta,Salif Tietietta,FW,GK-FW,1,8,0,1,-1,,0
 razack-sanou,Razack Sanou,FW,salif-tietietta,Salif Tietietta,FW,FW-FW,1,8,0,1,-1,,0
 dango-ouattara,Dango Ouattara,FW,moise-elohim-kabore,Moise Elohim Kaboré,FW,FW-FW,1,8,0,1,-1,,0
-aboubacar-camara,Aboubacar Camara,MF,pierre-landry-kabore,Pierre Landry Kaboré,FW,MF-FW,1,6,0,0,0,,0
-aboubacar-camara,Aboubacar Camara,MF,rachid-kouda,Rachid Kouda,MF,MF-MF,1,6,0,0,0,,0
+aboubacar-camara,Aboubacar Camara,FW,pierre-landry-kabore,Pierre Landry Kaboré,FW,FW-FW,1,6,0,0,0,,0
+aboubacar-camara,Aboubacar Camara,FW,rachid-kouda,Rachid Kouda,MF,MF-FW,1,6,0,0,0,,0
 pierre-landry-kabore,Pierre Landry Kaboré,FW,rachid-kouda,Rachid Kouda,MF,MF-FW,1,6,0,0,0,,0
 abdoul-guiebre,Abdoul Guiebre,DF,trova-boni,Trova Boni,DF,DF-DF,1,5,0,0,0,,0
 mamady-bangre,Mamady Bangré,FW,trova-boni,Trova Boni,DF,DF-FW,1,5,0,0,0,,0
@@ -1076,7 +1076,7 @@ abdoul-tapsoba,Abdoul Tapsoba,FW,aboubacar-bassinga,Aboubacar Bassinga,MF,MF-FW,
 aboubacar-bassinga,Aboubacar Bassinga,MF,adamo-nagalo,Adamo Nagalo,DF,DF-MF,1,5,0,0,0,,0
 aboubacar-bassinga,Aboubacar Bassinga,MF,arthur-zagre,Arthur Zagré,DF,DF-MF,1,5,0,0,0,,0
 aboubacar-bassinga,Aboubacar Bassinga,MF,edmond-tapsoba,Edmond Tapsoba,DF,DF-MF,1,5,0,0,0,,0
-aboubacar-bassinga,Aboubacar Bassinga,MF,kilian-nikiema,Kilian Nikiéma,GK,GK-MF,1,5,0,0,0,,0
+aboubacar-bassinga,Aboubacar Bassinga,MF,kilian-nikiema,Kilian Nikiema,GK,GK-MF,1,5,0,0,0,,0
 aboubacar-bassinga,Aboubacar Bassinga,MF,ousseni-bouda,Ousseni Bouda,FW,MF-FW,1,5,0,0,0,,0
 aboubacar-bassinga,Aboubacar Bassinga,MF,pakwo-gnanou,Pakwo Gnanou,DF,DF-MF,1,5,0,0,0,,0
 aboubacar-bassinga,Aboubacar Bassinga,MF,pierre-landry-kabore,Pierre Landry Kaboré,FW,MF-FW,1,5,0,0,0,,0

@@ -6,22 +6,22 @@ event_id,date,tournament,opponent,venue,gf,ga,pens,result,comp_class,n_lineup,n_
 10083099,2022-01-29,"Africa Cup of Nations, Knockout stage",Tunisia,H,1,0,,W,a,23,12,4-2-3-1,4-3-3
 10083102,2022-02-02,"Africa Cup of Nations, Knockout stage",Senegal,H,1,3,,L,a,23,15,4-3-3,4-2-3-1
 10083104,2022-02-05,"Africa Cup of Nations, Knockout stage",Cameroon,H,3,3,3-5,D,a,23,14,4-2-3-1,4-2-3-1
-10151732,2022-03-24,Int. Friendly Games,Kosovo,A,0,5,,L,a,21,0,4-3-3,4-3-3
-10152235,2022-03-29,Int. Friendly Games,Belgium,A,0,3,,L,a,23,0,4-2-3-1,3-4-2-1
+10151732,2022-03-24,International Friendly Games,Kosovo,A,0,5,,L,a,21,0,4-3-3,4-3-3
+10152235,2022-03-29,International Friendly Games,Belgium,A,0,3,,L,a,23,0,4-2-3-1,3-4-2-1
 10339110,2022-06-03,"Africa Cup of Nations, Qualification, Group B",Cabo Verde,H,2,0,,W,a,23,15,4-3-3,5-4-1
 10339120,2022-06-07,"Africa Cup of Nations, Qualification, Group B",Eswatini,A,3,1,,W,a,23,15,4-3-3,4-2-3-1
-10718435,2022-09-27,Int. Friendly Games,Comoros,H,2,1,,W,a,11,0,4-3-3,4-3-3
-10891794,2022-11-19,Int. Friendly Games,Côte d'Ivoire,H,2,1,,W,a,23,0,4-4-2,4-2-3-1
+10718435,2022-09-27,International Friendly Games,Comoros,H,2,1,,W,a,11,0,4-3-3,4-3-3
+10891794,2022-11-19,International Friendly Games,Côte d'Ivoire,H,2,1,,W,a,23,0,4-4-2,4-2-3-1
 11092139,2023-03-24,"Africa Cup of Nations, Qualification, Group B",Togo,H,1,0,,W,a,23,14,4-3-3,3-4-1-2
 10339159,2023-03-28,"Africa Cup of Nations, Qualification, Group B",Togo,A,1,1,,D,a,22,13,4-4-2,3-4-1-2
 10339183,2023-06-18,"Africa Cup of Nations, Qualification, Group B",Cabo Verde,A,1,3,,L,a,23,15,4-2-3-1,4-3-3
 10339208,2023-09-08,"Africa Cup of Nations, Qualification, Group B",Eswatini,H,0,0,,D,a,23,14,4-2-3-1,4-3-3
-11612976,2023-09-12,Int. Friendly Games,Morocco,A,0,1,,L,a,22,0,4-2-3-1,4-3-3
-11735406,2023-10-17,Int. Friendly Games,Mauritania,A,2,1,,W,a,11,0,4-3-3,4-4-2
+11612976,2023-09-12,International Friendly Games,Morocco,A,0,1,,L,a,22,0,4-2-3-1,4-3-3
+11735406,2023-10-17,International Friendly Games,Mauritania,A,2,1,,W,a,11,0,4-3-3,4-4-2
 11797997,2023-11-17,"FIFA World Cup, Qualification CAF, Group A",Guinea-Bissau,H,1,1,,D,a,23,0,4-3-3,4-1-4-1
 11798005,2023-11-21,"FIFA World Cup, Qualification CAF, Group A",Ethiopia,A,3,0,,W,a,22,0,4-4-2,4-4-2
-11940049,2024-01-05,Int. Friendly Games,Iran,A,1,2,,L,a,11,0,4-3-3,4-1-3-2
-11961075,2024-01-10,Int. Friendly Games,DR Congo,A,2,1,,W,a,11,0,3-5-2,4-4-2
+11940049,2024-01-05,International Friendly Games,Iran,A,1,2,,L,a,11,0,4-3-3,4-1-3-2
+11961075,2024-01-10,International Friendly Games,DR Congo,A,2,1,,W,a,11,0,3-5-2,4-4-2
 11761878,2024-01-16,"Africa Cup of Nations, Group D",Mauritania,H,1,0,,W,a,23,15,4-2-3-1,4-4-2
 11761889,2024-01-20,"Africa Cup of Nations, Group D",Algeria,A,2,2,,D,a,23,16,4-2-3-1,4-1-4-1
 11761902,2024-01-23,"Africa Cup of Nations, Group D",Angola,A,0,2,,L,a,23,16,4-2-3-1,4-3-3
