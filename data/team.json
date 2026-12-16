@@ -411,7 +411,7 @@
   },
   {
    "player_id": "kilian-nikiema",
-   "name": "Kilian Nikiéma",
+   "name": "Kilian Nikiema",
    "apps": 7,
    "starts": 6,
    "minutes": 612,
@@ -678,20 +678,20 @@
     "club": "AJEB"
    },
    {
-    "name": "Abdoulaye Diaby",
-    "pos": "FW",
-    "age": 18.1,
-    "window_id": "u17-2025",
-    "level": "U17",
-    "club": "AD DUHA"
-   },
-   {
     "name": "Kassoum Nana",
     "pos": "MF",
     "age": 18.1,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Basga JO"
+   },
+   {
+    "name": "Abdoulaye Diaby",
+    "pos": "FW",
+    "age": 18.2,
+    "window_id": "u17-2025",
+    "level": "U17",
+    "club": "AD DUHA"
    },
    {
     "name": "Soungalo Konaté",
@@ -816,7 +816,7 @@
    {
     "name": "Erwinn Nikiéma",
     "pos": "DF",
-    "age": 20.2,
+    "age": 20.3,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Red Star FC"
@@ -5465,7 +5465,7 @@
    {
     "player_id": "aboubacar-camara",
     "name": "Aboubacar Camara",
-    "pos": "MF",
+    "pos": "FW",
     "goals": 2,
     "openers": 2,
     "equalizers": 0,
