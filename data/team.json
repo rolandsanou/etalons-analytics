@@ -568,7 +568,7 @@
    {
     "name": "Bilhack Konaté",
     "pos": "MF",
-    "age": 16.3,
+    "age": 16.4,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Basga JO"
@@ -662,20 +662,20 @@
     "club": "Basga JO"
    },
    {
-    "name": "Ismaila Sawadogo",
-    "pos": "GK",
-    "age": 18.0,
-    "window_id": "u17-2023",
-    "level": "U17",
-    "club": "Cheetah FC"
-   },
-   {
     "name": "Alassana Bagayogo",
     "pos": "FW",
     "age": 18.0,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "AJEB"
+   },
+   {
+    "name": "Ismaila Sawadogo",
+    "pos": "GK",
+    "age": 18.1,
+    "window_id": "u17-2023",
+    "level": "U17",
+    "club": "Cheetah FC"
    },
    {
     "name": "Kassoum Nana",
@@ -696,7 +696,7 @@
    {
     "name": "Soungalo Konaté",
     "pos": "GK",
-    "age": 18.3,
+    "age": 18.4,
     "window_id": "u17-2025",
     "level": "U17",
     "club": "Majestic"
@@ -840,7 +840,7 @@
    {
     "name": "Nouhoun Bamba",
     "pos": "DF",
-    "age": 20.5,
+    "age": 20.6,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Tenakourou"
@@ -872,7 +872,7 @@
    {
     "name": "Bougasse Pouabizan",
     "pos": "FW",
-    "age": 20.9,
+    "age": 21.0,
     "window_id": "u17-2023",
     "level": "U17",
     "club": "Salitas"
